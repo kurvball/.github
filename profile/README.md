@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://www.kurvball.ca"><img src="kurvball-mark.svg" width="72" height="72" alt="Kurvball"></a>
-</p>
-
 <h1 align="center">Kurvball</h1>
 
 <p align="center">
