@@ -23,10 +23,10 @@ make that work trustworthy.
 
 ## Projects
 
-| Project | What it does | Docs | Latest |
+| Project | What it does | Docs | Releases |
 | --- | --- | --- | --- |
-| [**Ashlar**](https://github.com/kurvball/ashlar) | The rules for designing and building software with agents: lint rules, a shrink-only ratchet, a feature map and onboarding an agent can read. | [ashlar.kurvball.ca](https://ashlar.kurvball.ca) | [![Ashlar release](https://img.shields.io/github/v/release/kurvball/ashlar?label=&color=006f62)](https://github.com/kurvball/ashlar/releases) |
-| [**Rehearse**](https://github.com/kurvball/rehearse) | Rehearse a change before it ships: bring a product up, sign in as anyone, and compare the change with what production runs. | [rehearse.kurvball.ca](https://rehearse.kurvball.ca) | [![Rehearse release](https://img.shields.io/github/v/release/kurvball/rehearse?label=&color=006f62)](https://github.com/kurvball/rehearse/releases) |
+| [**Ashlar**](https://github.com/kurvball/ashlar) | The rules for designing and building software with agents: lint rules, a shrink-only ratchet, a feature map and onboarding an agent can read. | [ashlar.kurvball.ca](https://ashlar.kurvball.ca) | [Releases](https://github.com/kurvball/ashlar/releases) |
+| [**Rehearse**](https://github.com/kurvball/rehearse) | Rehearse a change before it ships: bring a product up, sign in as anyone, and compare the change with what production runs. | [rehearse.kurvball.ca](https://rehearse.kurvball.ca) | [Releases](https://github.com/kurvball/rehearse/releases) |
 
 More projects join this list as they go public.
 
