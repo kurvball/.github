@@ -1,4 +1,4 @@
-[Kurvball](https://www.kurvball.ca) is a workspace where product, design and engineering teams agree on what to build
+[Kurvball](https://kurvball.ca) is a workspace where product, design and engineering teams agree on what to build
 before anyone builds it. AI drafts, people decide. We build Kurvball with agents, and we open-source the tools that
 make that work trustworthy.
 
